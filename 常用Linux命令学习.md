@@ -5,6 +5,14 @@ sudo docker rm $(sudo docker ps -a -q)
 1. #根据容器的状态，删除Exited状态的容器  
 sudo docker rm $(sudo docker ps -qf status=exited)
 
+## 如何删除本地docker images镜像
+1. 查看本地docker镜像  
+sudo docker images
+1. 删除docker镜像
+sudo docker rmi dockerid
+> 当有关联的docker容器时，无法删除；需要先删除docker容器
+
+
 # shell
 ## Linux向文件末尾追加命令
 
