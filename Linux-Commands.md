@@ -1,3 +1,12 @@
+## Linux下如何切换用户 
+1.   切换用户的命令为：su username  
+1.  从普通用户切换到root用户，还可以使用命令：sudo su  
+1. 在终端输入exit或logout或使用快捷方式ctrl+d，可以退回到原来用户，其实ctrl+d也是执行的exit命令  
+1. $表示普通用户
+1. #表示超级用户，也就是root用户
+
+
+
 ## Linux查看用户列表
 cat /etc/passwd 可以查看所有用户的列表  
 cat /etc/group 查看用户组  
